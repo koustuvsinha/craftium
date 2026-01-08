@@ -12,4 +12,4 @@
 	url = https://github.com/minetest-mirrors/mobs_redo
 [submodule "craftium-envs/common_games/VoxeLibre"]
 	path = craftium-envs/common_games/VoxeLibre
-	url = https://git.minetest.land/VoxeLibre/VoxeLibre.git
+	url = https://github.com/VoxeLibre/VoxeLibre.git 
